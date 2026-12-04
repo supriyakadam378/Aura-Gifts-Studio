@@ -227,13 +227,18 @@ button {
    Hero 5-Slide Carousel
    ========================================================= */
 .hero-section {
-  padding: 28px 0 18px;
+  padding: 0;
+}
+
+.hero-section .container {
+  max-width: none;
+  padding: 0;
 }
 
 .carousel {
   position: relative;
   width: 100%;
-  border-radius: var(--radius-lg);
+  border-radius: 0;
   overflow: hidden;
   box-shadow: var(--shadow-md);
   background: #231f1d;
