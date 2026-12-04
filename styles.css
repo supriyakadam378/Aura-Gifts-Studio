@@ -407,6 +407,22 @@ button {
   background: #ffffff;
 }
 
+.promo-banner-section {
+  padding-bottom: 18px;
+}
+
+.promo-banner-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.thank-you-banner-image {
+  margin-top: 28px;
+}
+
 /* =========================================================
    Categories Section
    ========================================================= */
@@ -438,7 +454,7 @@ button {
 
 .category-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -481,7 +497,7 @@ button {
 
 .category-cover {
   width: 100%;
-  height: 128px;
+  height: 200px;
   border-radius: var(--radius-sm);
   object-fit: cover;
 }
@@ -848,10 +864,6 @@ button {
    Responsive Breakpoints
    ========================================================= */
 @media (max-width: 980px) {
-  .category-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
   .product-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -879,8 +891,11 @@ button {
   }
 
   .category-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 14px;
+  }
+
+  .category-cover {
+    height: 150px;
   }
 
   .product-grid {
