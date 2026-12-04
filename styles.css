@@ -417,23 +417,22 @@ button {
   padding-bottom: 18px;
 }
 
+.promo-banner-section .container {
+  max-width: none;
+  padding: 0;
+}
+
 .promo-banner-image {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-md);
-}
-
-.thank-you-banner-image {
-  margin-top: 28px;
 }
 
 /* =========================================================
    Categories Section
    ========================================================= */
 .categories-section {
-  padding: 36px 0 72px;
+  padding: 36px 0 28px;
 }
 
 .section-header {
