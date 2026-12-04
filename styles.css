@@ -414,7 +414,7 @@ button {
 }
 
 .promo-banner-section {
-  padding-bottom: 18px;
+  padding: 24px 0 18px;
 }
 
 .promo-banner-section .container {
@@ -432,7 +432,7 @@ button {
    Categories Section
    ========================================================= */
 .categories-section {
-  padding: 36px 0 28px;
+  padding: 36px 0 0;
 }
 
 .section-header {
